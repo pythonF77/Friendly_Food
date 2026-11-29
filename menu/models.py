@@ -3,7 +3,9 @@ from django.db import models
 class Menu(models.Model):
     name = models.CharField(max_length=50)
     price = models.DecimalField(max_digits=10, decimal_places=2, default=0)
-    image = models.ImageField(upload_to='menu_images/', blank=True, null=True)
+    image = models.ImageField('Asosiy rasm', upload_to='menu_images/', blank=True, null=True)
+    image_2 = models.ImageField('2-rasm', upload_to='menu_images/', blank=True, null=True)
+    image_3 = models.ImageField('3-rasm', upload_to='menu_images/', blank=True, null=True)
 
     class Meta:
         verbose_name= "Menyular"

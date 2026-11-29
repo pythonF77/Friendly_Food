@@ -259,6 +259,13 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .detail-photo { min-height: 390px; display: grid; place-items: center; overflow: hidden; background: #d8e1dd; border-radius: 45% 45% 5px 5px; }
 .detail-photo img { width: 100%; height: 100%; max-height: 520px; object-fit: cover; }
 .detail-photo .photo-fallback { font-size: 70px; }
+.detail-photo[data-carousel] { position: relative; aspect-ratio: 1; min-height: 0; max-height: 520px; display: block; }
+.detail-photo[data-carousel] img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
+.detail-photo[data-carousel] img.active { opacity: 1; }
+.detail-photo[data-carousel] .gallery-count { z-index: 2; }
+.detail-photo[data-carousel] .gallery-count[hidden], .detail-photo[data-carousel] .gallery-placeholder[hidden] { display: none; }
+.detail-photo[data-carousel] .gallery-placeholder { z-index: 1; font-size: 70px; }
+
 .detail-copy h1 { font-size: clamp(38px, 5vw, 58px); line-height: 1.05; }
 .detail-description { margin: 17px 0 31px; color: var(--muted); }
 .detail-price-label { color: var(--muted); font-size: 13px; }
@@ -296,6 +303,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .detail-main { padding: 34px 18px 48px; }
   .detail-layout { max-width: 520px; grid-template-columns: 1fr; gap: 27px; }
   .detail-photo { min-height: min(78vw, 360px); max-height: 400px; }
+  .detail-photo[data-carousel] { width: min(100%, 400px); min-height: 0; max-height: none; justify-self: center; }
   .detail-copy h1 { font-size: 42px; }
   .detail-description { margin: 11px 0 22px; }
   .detail-page .site-footer { width: calc(100% - 36px); }

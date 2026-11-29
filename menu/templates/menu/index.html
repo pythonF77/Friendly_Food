@@ -1,4 +1,4 @@
-{% load static %}
+{% load static humanize %}
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -10,16 +10,16 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--green:#173d2b;--deep:#102b20;--gold:#d7a94b;--cream:#f6f3eb;--ink:#17231c;--muted:#68736b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{text-decoration:none;color:inherit}.topbar{background:var(--deep);color:#e9e5d8;text-align:center;padding:10px 18px;font-size:12px;letter-spacing:1.4px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e9e6dd}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;color:var(--green)}.brand-mark{width:42px;height:42px;background:var(--green);color:var(--gold);display:grid;place-items:center;font-family:Georgia;font-size:25px}.navlinks{display:flex;gap:34px;font-size:14px;font-weight:600}.navlinks a:hover{color:#a97820}.nav-cta,.button{background:var(--gold);color:#17231c;padding:14px 22px;font-weight:800;font-size:13px;letter-spacing:.4px;border:0;display:inline-block;transition:.25s}.nav-cta:hover,.button:hover{background:#e8bd68;transform:translateY(-2px)}.hero{min-height:610px;background:var(--deep);display:grid;grid-template-columns:1fr 1.05fr;color:white;padding:62px 7%;gap:5%;align-items:center;overflow:hidden}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(44px,5.2vw,76px);line-height:1.06;margin:22px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:470px;color:#c6d0c8;line-height:1.8;font-size:16px;margin-bottom:30px}.hero-actions{display:flex;gap:14px;align-items:center}.outline{border:1px solid #829186;color:white;padding:13px 21px;font-size:13px;font-weight:700}.hero-photo{height:475px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;border:8px solid rgba(255,255,255,.08)}.photo-tag{position:absolute;bottom:24px;left:-25px;background:var(--gold);color:var(--deep);padding:17px 22px;font-weight:800;letter-spacing:.5px}.stats{display:flex;gap:38px;margin-top:43px}.stat strong{font-family:"Playfair Display";font-size:27px;color:var(--gold);display:block}.stat small{color:#b9c4bc;font-size:11px;letter-spacing:1px}.section{padding:88px 7%}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:34px}.section h2{font:700 clamp(34px,4vw,48px)/1.1 "Playfair Display",serif;margin:12px 0 0}.section-sub{color:var(--muted);font-size:14px;max-width:430px;line-height:1.7}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.food-card{background:#fff;border:1px solid #e8e4da;transition:.25s;overflow:hidden}.food-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px #1a302015}.food-card img{width:100%;height:270px;object-fit:cover;display:block}.food-info{padding:21px 22px 23px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{text-decoration:none;color:inherit}.topbar{background:var(--deep);color:#e9e5d8;text-align:center;padding:10px 18px;font-size:12px;letter-spacing:1.4px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e9e6dd}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;color:var(--green)}.brand-mark{width:42px;height:42px;background:var(--green);color:var(--gold);display:grid;place-items:center;font-family:Georgia;font-size:25px}.navlinks{display:flex;gap:34px;font-size:14px;font-weight:600}.navlinks a:hover{color:#a97820}.nav-cta,.button{background:var(--gold);color:#17231c;padding:14px 22px;font-weight:800;font-size:13px;letter-spacing:.4px;border:0;display:inline-block;transition:.25s}.nav-cta:hover,.button:hover{background:#e8bd68;transform:translateY(-2px)}.hero{min-height:610px;background:var(--deep);display:grid;grid-template-columns:1fr 1.05fr;color:white;padding:62px 7%;gap:5%;align-items:center;overflow:hidden}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(44px,5.2vw,76px);line-height:1.06;margin:22px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:470px;color:#c6d0c8;line-height:1.8;font-size:16px;margin-bottom:30px}.hero-actions{display:flex;gap:14px;align-items:center}.outline{border:1px solid #829186;color:white;padding:13px 21px;font-size:13px;font-weight:700}.hero-photo{width:100%;max-width:520px;aspect-ratio:1;position:relative;justify-self:end;background:var(--deep)}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;border:8px solid rgba(255,255,255,.08);clip-path:circle(47.5% at 50% 50%)}.photo-tag{position:absolute;bottom:24px;left:-25px;background:var(--gold);color:var(--deep);padding:17px 22px;font-weight:800;letter-spacing:.5px}.stats{display:flex;gap:38px;margin-top:43px}.stat strong{font-family:"Playfair Display";font-size:27px;color:var(--gold);display:block}.stat small{color:#b9c4bc;font-size:11px;letter-spacing:1px}.section{padding:88px 7%}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:34px}.section h2{font:700 clamp(34px,4vw,48px)/1.1 "Playfair Display",serif;margin:12px 0 0}.section-sub{color:var(--muted);font-size:14px;max-width:430px;line-height:1.7}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.food-card{background:#fff;border:1px solid #e8e4da;transition:.25s;overflow:hidden}.food-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px #1a302015}.food-card img{width:100%;height:270px;object-fit:cover;display:block}.food-info{padding:21px 22px 23px}
 .food-gallery{height:290px;position:relative;overflow:hidden;background:#e5e1d7}
 .food-gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity 1.25s ease}
 .food-gallery img.active{opacity:1}
-.gallery-count{position:absolute;right:14px;bottom:14px;background:rgba(16,43,32,.88);color:#fff;padding:7px 10px;font-size:11px;letter-spacing:1px}
+.gallery-placeholder[hidden],.gallery-count[hidden]{display:none}.gallery-placeholder{position:absolute;inset:0;display:grid;place-items:center;color:#b8c6bc;font:700 38px "Playfair Display",serif;background:linear-gradient(145deg,#173d2b,#102b20)}.menu-empty{grid-column:1/-1;display:grid;gap:7px;padding:36px;background:#fff;border:1px solid #e8e4da;color:var(--deep)}.menu-empty span{color:var(--muted);font-size:14px}.gallery-count{position:absolute;right:14px;bottom:14px;background:rgba(16,43,32,.88);color:#fff;padding:7px 10px;font-size:11px;letter-spacing:1px}
 .food-card,.food-card img,.food-gallery{border-radius:0!important}
 @media(max-width:560px){.food-gallery{height:270px}}
 .food-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.food-card h3{font:700 23px "Playfair Display",serif;margin:0 0 8px}.price{color:#9a6a18;font-weight:800;white-space:nowrap}.food-card p{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 18px}.order-link{font-size:12px;font-weight:800;letter-spacing:1px;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:5px}.feature{background:#e9e5d9;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}.feature-img{height:430px}.feature-img img{width:100%;height:100%;object-fit:cover;display:block}.feature-copy p{line-height:1.9;color:#5e6a61;max-width:500px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}.feature-item{border-left:3px solid var(--gold);padding:8px 14px;font-weight:700;font-size:14px}.callout{background:var(--green);color:white;padding:66px 7%;display:flex;justify-content:space-between;align-items:center;gap:30px}.callout h2{font:700 38px "Playfair Display";margin:0 0 10px}.callout p{color:#c4d0c7;margin:0}.location-section{background:#f0ede4}.location-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:stretch}.location-card{background:#173d2b;color:#fff;padding:36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.location-card p{color:#d0d9d2;line-height:1.8;font-size:14px;margin:14px 0 24px}.location-map{min-height:340px;background:#e3dfd4;border:1px solid #ddd6c8}.location-map iframe,.location-map img{width:100%;height:100%;min-height:340px;border:0;display:block;object-fit:cover}.location-pin{font-size:30px;color:#d7a94b;margin-bottom:14px}.footer{background:#0d241a;color:#c6d0c8;padding:40px 7%;display:flex;justify-content:space-between;gap:20px;font-size:13px}.footer strong{color:white}.mobile-menu{display:none}
-@media(max-width:850px){.nav{padding:0 5%;height:72px}.navlinks{display:none}.mobile-menu{display:block;font-size:25px;color:var(--green)}.nav-cta{padding:12px 14px}.hero{grid-template-columns:1fr;padding:52px 6%;gap:35px}.hero-photo{height:350px}.photo-tag{left:-8px}.stats{gap:22px}.section{padding:65px 6%}.menu-grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.feature-img{height:330px}.callout{padding:50px 6%;align-items:flex-start;flex-direction:column}.footer{padding:32px 6%;flex-direction:column}.location-wrap{grid-template-columns:1fr}.location-card{padding:28px}.location-map,.location-map iframe{min-height:290px}}
-@media(max-width:560px){.topbar{font-size:10px}.brand{font-size:16px}.brand-mark{width:36px;height:36px}.nav-cta{font-size:11px}.hero h1{font-size:46px}.hero-photo{height:280px}.stats{gap:18px}.stat strong{font-size:23px}.stat small{font-size:9px}.section-head{display:block}.section-sub{margin-top:15px}.menu-grid{grid-template-columns:1fr}.food-card img{height:260px}.feature-list{grid-template-columns:1fr 1fr}.callout h2{font-size:32px}}
+@media(max-width:850px){.nav{padding:0 5%;height:72px}.navlinks{display:none}.mobile-menu{display:block;font-size:25px;color:var(--green)}.nav-cta{padding:12px 14px}.hero{grid-template-columns:1fr;padding:52px 6%;gap:35px}.hero-photo{justify-self:center}.photo-tag{left:-8px}.stats{gap:22px}.section{padding:65px 6%}.menu-grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.feature-img{height:330px}.callout{padding:50px 6%;align-items:flex-start;flex-direction:column}.footer{padding:32px 6%;flex-direction:column}.location-wrap{grid-template-columns:1fr}.location-card{padding:28px}.location-map,.location-map iframe{min-height:290px}}
+@media(max-width:560px){.topbar{font-size:10px}.brand{font-size:16px}.brand-mark{width:36px;height:36px}.nav-cta{font-size:11px}.hero h1{font-size:46px}.stats{gap:18px}.stat strong{font-size:23px}.stat small{font-size:9px}.section-head{display:block}.section-sub{margin-top:15px}.menu-grid{grid-template-columns:1fr}.food-card img{height:260px}.feature-list{grid-template-columns:1fr 1fr}.callout h2{font-size:32px}}
 </style>
 </head>
 <body>
@@ -39,37 +39,28 @@
   <div class="hero-actions"><a class="button" href="#menu">MENYUNI KO‘RISH →</a><a class="outline" href="#about">Biz haqimizda</a></div>
   <div class="stats"><div class="stat"><strong>100%</strong><small>YANGI MASALLIQ</small></div><div class="stat"><strong>♥</strong><small>MEHR BILAN</small></div><div class="stat"><strong>2027</strong><small>YANGI TAASSUROT</small></div></div>
  </div>
- <div class="hero-photo"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1400&q=90" alt="Milliy taom dasturxoni"><div class="photo-tag">DO‘STLIK TA’MI — UNUTILMAS!</div></div>
+ <div class="hero-photo"><img src="{% static 'menu/images/dostlik-oshxona-hero.jpg' %}" alt="Oshxona binosi"><div class="photo-tag">DO‘STLIK TA’MI — UNUTILMAS!</div></div>
 </section>
 <section class="section" id="menu">
  <div class="section-head"><div><div class="eyebrow">Bizning menyu</div><h2>Sevimli ta’mlaringiz</h2></div><p class="section-sub">Oshxonamizning eng mazali taomlari. Har kuni yangi masalliqlar va alohida e’tibor bilan tayyorlanadi.</p></div>
  <div class="menu-grid">
-  <article class="food-card"><div class="food-gallery" data-carousel>
-   <img class="active" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=1000&q=85" alt="O‘zbek palovi 1">
-   <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85" alt="O‘zbek palovi 2">
-   <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="O‘zbek palovi 3">
-   <span class="gallery-count">1 / 3</span></div>
-   <div class="food-info"><div class="food-top"><h3>O‘zbek palovi</h3><span class="price">35 000 so‘m</span></div><p>Mayin guruch, sarxil sabzi va mazali go‘sht bilan.</p><a class="order-link" href="#contact">BUYURTMA BERISH ↗</a></div></article>
-  <article class="food-card"><div class="food-gallery" data-carousel>
-   <img class="active" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="Qozon kabob 1">
-   <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1000&q=85" alt="Qozon kabob 2">
-   <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85&sat=-15" alt="Qozon kabob 3">
-   <span class="gallery-count">1 / 3</span></div>
-   <div class="food-info"><div class="food-top"><h3>Qozon kabob</h3><span class="price">45 000 so‘m</span></div><p>Qozonda dimlangan go‘sht va tilladek qizargan kartoshka.</p><a class="order-link" href="#contact">BUYURTMA BERISH ↗</a></div></article>
-  <article class="food-card"><div class="food-gallery" data-carousel>
-   <img class="active" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1000&q=85" alt="Manti 1">
-   <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1000&q=85" alt="Manti 2">
-   <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Manti 3">
-   <span class="gallery-count">1 / 3</span></div>
-   <div class="food-info"><div class="food-top"><h3>Uy mantisi</h3><span class="price">8 000 so‘m</span></div><p>An’anaviy usulda tugilgan, shirali va to‘yimli manti.</p><a class="order-link" href="#contact">BUYURTMA BERISH ↗</a></div></article>
-  <article class="food-card"><div class="food-gallery" data-carousel>
-   <img class="active" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Sho‘rva 1">
-   <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=1000&q=85" alt="Sho‘rva 2">
-   <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1000&q=85" alt="Sho‘rva 3">
-   <span class="gallery-count">1 / 3</span></div>
-   <div class="food-info"><div class="food-top"><h3>Milliy sho‘rva</h3><span class="price">28 000 so‘m</span></div><p>To‘yimli qaynatma, sabzavotlar va xushbo‘y ko‘katlar.</p><a class="order-link" href="#contact">BUYURTMA BERISH ↗</a></div></article>
- </div>
-</section>
+   {% for menyu in menyular %}
+   <article class="food-card"><div class="food-gallery" data-carousel>
+    {% if menyu.gallery_images %}
+      {% for photo in menyu.gallery_images %}
+      <img{% if forloop.first %} class="active"{% endif %} src="{{ photo.url }}" data-fallback-src="{{ menyu.fallback_image_url }}" alt="{{ photo.alt }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+      {% endfor %}
+      {% if menyu.gallery_images|length > 1 %}<span class="gallery-count">1 / {{ menyu.gallery_images|length }}</span>{% endif %}
+    {% elif menyu.fallback_image_url %}
+      <img class="active" src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy">
+    {% endif %}
+    <span class="gallery-placeholder" aria-label="Rasm mavjud emas" hidden>D</span>
+   </div>
+   <div class="food-info"><div class="food-top"><h3>{{ menyu.name }}</h3><span class="price">{{ menyu.price|floatformat:0|intcomma }} so‘m</span></div><p>Oshxonamizda mehr bilan tayyorlangan taom.</p><a class="order-link" href="{% url 'menu_detail' menyu.pk %}">TAOMNI KO‘RISH ↗</a></div></article>
+   {% empty %}
+   <div class="menu-empty"><strong>Hozircha menyu bo‘sh.</strong><span>Admin sahifasida taom qo‘shsangiz, shu yerda ko‘rinadi.</span></div>
+   {% endfor %}
+  </div></section>
 <section class="section feature" id="about">
  <div class="feature-img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Oshxona taomi"></div>
  <div class="feature-copy"><div class="eyebrow">Biz haqimizda</div><h2>Taomda sifat,<br>dasturxonda fayz.</h2><p>Do‘stlik oshxonasi — milliy taomlarimizning betakror ta’mini qadrlaydiganlar uchun. Sizni samimiy muhit va mazali taomlar bilan kutib olamiz.</p><div class="feature-list"><div class="feature-item">✓ Sarxil masalliqlar</div><div class="feature-item">✓ Milliy retseptlar</div><div class="feature-item">✓ Toza va ozoda</div><div class="feature-item">✓ Samimiy xizmat</div></div><a class="button" href="#contact">BIZ BILAN BOG‘LANING</a></div>
@@ -84,19 +75,6 @@
 <section class="callout" id="contact"><div><div class="eyebrow">Sizni kutamiz</div><h2>Bugun mazali taom tanlang!</h2><p>Buyurtma va ma’lumot uchun qo‘ng‘iroq qiling: +998 91 757 05 77.</p></div><a class="button" href="tel:+998917570577">☎ +998 91 757 05 77</a></section>
 </main>
 <footer class="footer"><div><strong>DO‘STLIK OSHXONASI</strong><br>Milliy ta’m va samimiy xizmat.</div><div>Namangan, O‘zbekiston<br>© 2027 Do‘stlik Oshxonasi</div></footer>
-<script>
-document.querySelectorAll('[data-carousel]').forEach((gallery) => {
-  const slides = Array.from(gallery.querySelectorAll('img'));
-  const counter = gallery.querySelector('.gallery-count');
-  let current = 0;
-  if (slides.length < 2) return;
-  window.setInterval(() => {
-    slides[current].classList.remove('active');
-    current = (current + 1) % slides.length;
-    slides[current].classList.add('active');
-    if (counter) counter.textContent = `${current + 1} / ${slides.length}`;
-  }, 4200);
-});
-</script>
+<script src="{% static 'menu/js/menu-gallery.js' %}" defer></script>
 </body>
 </html>

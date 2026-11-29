@@ -3,7 +3,8 @@ from .models import Menu, MenuComment, MenuReaction
 
 @admin.register(Menu)
 class MenuAdmin(admin.ModelAdmin):
-    list_display = ('name', 'price', 'image')
+    list_display = ('name', 'price')
+    fields = ('name', 'price', 'image', 'image_2', 'image_3')
     search_fields = ('name',)
     ordering = ('name',)
     list_per_page = 25

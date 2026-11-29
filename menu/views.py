@@ -27,7 +27,6 @@ MENU_IMAGE_FALLBACKS = {
     "osh-devzira": "devzira-osh.jpg",
     "osh-lavzer": "osh-lazer.jpg",
     "qotirma": "qotirma.jpg",
-    "qovirma-lagman": "qovurma-lagman.jpg",
     "qovurma-lagman": "qovurma-lagman.jpg",
     "birzol": "birizol.jpg",
     "brizol": "birizol.jpg",
@@ -51,6 +50,14 @@ MENU_IMAGE_FALLBACKS = {
 def _set_fallback_image(item):
     image_name = MENU_IMAGE_FALLBACKS.get(slugify(item.name))
     item.fallback_image_url = static(f"menu/images/dishes/{image_name}") if image_name else ""
+    item.gallery_images = []
+    for image_field in (item.image, item.image_2, item.image_3):
+        if not image_field:
+            continue
+        try:
+            item.gallery_images.append({"url": image_field.url, "alt": item.name})
+        except (ValueError, OSError):
+            continue
     return item
 
 
