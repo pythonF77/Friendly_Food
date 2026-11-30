@@ -3,7 +3,8 @@
 <html lang="uz">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#102b20">
 <title>Do‘stlik Oshxonasi | 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,15 +21,19 @@
 .food-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.food-card h3{font:700 23px "Playfair Display",serif;margin:0 0 8px}.price{color:#9a6a18;font-weight:800;white-space:nowrap}.food-card p{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 18px}.order-link{font-size:12px;font-weight:800;letter-spacing:1px;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:5px}.feature{background:#e9e5d9;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}.feature-img{height:430px}.feature-img img{width:100%;height:100%;object-fit:cover;display:block}.feature-copy p{line-height:1.9;color:#5e6a61;max-width:500px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}.feature-item{border-left:3px solid var(--gold);padding:8px 14px;font-weight:700;font-size:14px}.callout{background:var(--green);color:white;padding:66px 7%;display:flex;justify-content:space-between;align-items:center;gap:30px}.callout h2{font:700 38px "Playfair Display";margin:0 0 10px}.callout p{color:#c4d0c7;margin:0}.location-section{background:#f0ede4}.location-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:stretch}.location-card{background:#173d2b;color:#fff;padding:36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.location-card p{color:#d0d9d2;line-height:1.8;font-size:14px;margin:14px 0 24px}.location-map{min-height:340px;background:#e3dfd4;border:1px solid #ddd6c8}.location-map iframe,.location-map img{width:100%;height:100%;min-height:340px;border:0;display:block;object-fit:cover}.location-pin{font-size:30px;color:#d7a94b;margin-bottom:14px}.footer{background:#0d241a;color:#c6d0c8;padding:40px 7%;display:flex;justify-content:space-between;gap:20px;font-size:13px}.footer strong{color:white}.mobile-menu{display:none}
 @media(max-width:850px){.nav{padding:0 5%;height:72px}.navlinks{display:none}.mobile-menu{display:block;font-size:25px;color:var(--green)}.nav-cta{padding:12px 14px}.hero{grid-template-columns:1fr;padding:52px 6%;gap:35px}.hero-photo{justify-self:center}.photo-tag{left:-8px}.stats{gap:22px}.section{padding:65px 6%}.menu-grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.feature-img{height:330px}.callout{padding:50px 6%;align-items:flex-start;flex-direction:column}.footer{padding:32px 6%;flex-direction:column}.location-wrap{grid-template-columns:1fr}.location-card{padding:28px}.location-map,.location-map iframe{min-height:290px}}
 @media(max-width:560px){.topbar{font-size:10px}.brand{font-size:16px}.brand-mark{width:36px;height:36px}.nav-cta{font-size:11px}.hero h1{font-size:46px}.stats{gap:18px}.stat strong{font-size:23px}.stat small{font-size:9px}.section-head{display:block}.section-sub{margin-top:15px}.menu-grid{grid-template-columns:1fr}.food-card img{height:260px}.feature-list{grid-template-columns:1fr 1fr}.callout h2{font-size:32px}}
+.mobile-menu{display:none}
+@media(max-width:850px){.nav{position:sticky;gap:8px;min-height:72px;height:auto;padding:10px 5%;flex-wrap:wrap}.nav-cta{margin-left:auto;min-height:44px;padding:12px 14px}.mobile-menu{width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #d8dfd7;background:#fff;color:var(--green);font:700 23px/1 "DM Sans",sans-serif;cursor:pointer}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;z-index:12;gap:0;padding:8px 5% 14px;background:#fff;border-bottom:1px solid #e9e6dd;box-shadow:0 12px 20px #102b2014}.navlinks.is-open{display:grid}.navlinks a{min-height:48px;display:flex;align-items:center;padding:0 8px;border-bottom:1px solid #f0eee7}.navlinks a:last-child{border-bottom:0}.hero{min-height:0;padding:38px 6% 48px}.hero-photo{width:min(100%,420px);aspect-ratio:1;height:auto}.section{padding:58px 6%}.feature-img{height:min(78vw,360px)}.location-map,.location-map iframe,.location-map img{min-height:290px}}
+@media(max-width:560px){.nav{padding-inline:4%}.brand{font-size:15px}.brand-mark{width:36px;height:36px}.nav-cta{min-height:42px;padding:10px 11px;font-size:10px;letter-spacing:0}.mobile-menu{flex:none}.hero h1{font-size:clamp(34px,10.8vw,46px)}.hero p{font-size:15px}.hero-actions{flex-wrap:wrap}.outline,.button{min-height:46px}.stats{flex-wrap:wrap}.stat small{font-size:9px}.section{padding:48px 5%}.section h2{font-size:clamp(30px,9vw,40px)}.food-info{padding:18px}.food-card h3{font-size:21px}.price{font-size:13px}.feature-list{gap:10px}.feature-item{padding:8px 10px;font-size:12px}.location-card{padding:24px}.location-card .button{width:100%}.footer{font-size:12px}}
+.hero{position:relative;isolation:isolate}.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.34;background-image:radial-gradient(circle,rgba(231,190,104,.95) 0 1px,transparent 1.8px),radial-gradient(circle,rgba(255,255,255,.8) 0 1px,transparent 1.8px);background-size:89px 89px,137px 137px;background-position:13px 17px,48px 59px;animation:holiday-glow 18s linear infinite}@keyframes holiday-glow{to{background-position:102px 106px,-89px -78px}}@media(prefers-reduced-motion:reduce){.hero::before{animation:none}}
 </style>
 </head>
 <body>
-<div class="topbar">NAMANGAN • MILLIY TAOMLAR • MEHR BILAN TAYYORLANADI</div>
-<nav class="nav">
-  <a class="brand" href="#"><span class="brand-mark">D</span><span>DO‘STLIK<br><small style="font-size:10px;letter-spacing:2px">OSHXONASI</small></span></a>
-  <div class="navlinks"><a href="#home">Bosh sahifa</a><a href="#menu">Menyu</a><a href="#about">Biz haqimizda</a><a href="#location">Manzil</a><a href="#contact">Aloqa</a></div>
+<div class="topbar">NAMANGAN • 2027 YANGI YIL DASTURXONI • MEHR BILAN TAYYORLANADI</div>
+<nav class="nav" aria-label="Asosiy navigatsiya">
+  <a class="brand" href="{% url 'menu_home' %}" aria-label="Do‘stlik oshxonasi — bosh sahifa"><span class="brand-mark" aria-hidden="true">D</span><span>DO‘STLIK<br><small style="font-size:10px;letter-spacing:2px">OSHXONASI</small></span></a>
+  <div class="navlinks" id="primary-nav"><a href="#home">Bosh sahifa</a><a href="#menu">Menyu</a><a href="#about">Biz haqimizda</a><a href="#location">Manzil</a><a href="#contact">Aloqa</a></div>
   <a class="nav-cta" href="#contact">BUYURTMA BERISH ↗</a>
-  <span class="mobile-menu">☰</span>
+  <button class="mobile-menu" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="primary-nav"><span aria-hidden="true">☰</span></button>
 </nav>
 <main>
 <section class="hero" id="home">
@@ -39,7 +44,7 @@
   <div class="hero-actions"><a class="button" href="#menu">MENYUNI KO‘RISH →</a><a class="outline" href="#about">Biz haqimizda</a></div>
   <div class="stats"><div class="stat"><strong>100%</strong><small>YANGI MASALLIQ</small></div><div class="stat"><strong>♥</strong><small>MEHR BILAN</small></div><div class="stat"><strong>2027</strong><small>YANGI TAASSUROT</small></div></div>
  </div>
- <div class="hero-photo"><img src="{% static 'menu/images/dostlik-oshxona-hero.jpg' %}" alt="Oshxona binosi"><div class="photo-tag">DO‘STLIK TA’MI — UNUTILMAS!</div></div>
+ <div class="hero-photo"><img src="{% static 'menu/images/dostlik-oshxona-hero.jpg' %}" alt="Do‘stlik oshxonasi binosi" width="720" height="720" fetchpriority="high" decoding="async"><div class="photo-tag">DO‘STLIK TA’MI — UNUTILMAS!</div></div>
 </section>
 <section class="section" id="menu">
  <div class="section-head"><div><div class="eyebrow">Bizning menyu</div><h2>Sevimli ta’mlaringiz</h2></div><p class="section-sub">Oshxonamizning eng mazali taomlari. Har kuni yangi masalliqlar va alohida e’tibor bilan tayyorlanadi.</p></div>
@@ -48,11 +53,11 @@
    <article class="food-card"><div class="food-gallery" data-carousel>
     {% if menyu.gallery_images %}
       {% for photo in menyu.gallery_images %}
-      <img{% if forloop.first %} class="active"{% endif %} src="{{ photo.url }}" data-fallback-src="{{ menyu.fallback_image_url }}" alt="{{ photo.alt }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+      <img{% if forloop.first %} class="active"{% endif %} src="{{ photo.url }}" data-fallback-src="{{ menyu.fallback_image_url }}" alt="{{ photo.alt }}" loading="lazy" decoding="async">
       {% endfor %}
       {% if menyu.gallery_images|length > 1 %}<span class="gallery-count">1 / {{ menyu.gallery_images|length }}</span>{% endif %}
     {% elif menyu.fallback_image_url %}
-      <img class="active" src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy">
+      <img class="active" src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy" decoding="async">
     {% endif %}
     <span class="gallery-placeholder" aria-label="Rasm mavjud emas" hidden>D</span>
    </div>
@@ -62,19 +67,20 @@
    {% endfor %}
   </div></section>
 <section class="section feature" id="about">
- <div class="feature-img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Oshxona taomi"></div>
+ <div class="feature-img"><img src="{% static 'menu/images/dishes/devzira-osh.jpg' %}" alt="Do‘stlik oshxonasida tayyorlangan palov" loading="lazy" decoding="async"></div>
  <div class="feature-copy"><div class="eyebrow">Biz haqimizda</div><h2>Taomda sifat,<br>dasturxonda fayz.</h2><p>Do‘stlik oshxonasi — milliy taomlarimizning betakror ta’mini qadrlaydiganlar uchun. Sizni samimiy muhit va mazali taomlar bilan kutib olamiz.</p><div class="feature-list"><div class="feature-item">✓ Sarxil masalliqlar</div><div class="feature-item">✓ Milliy retseptlar</div><div class="feature-item">✓ Toza va ozoda</div><div class="feature-item">✓ Samimiy xizmat</div></div><a class="button" href="#contact">BIZ BILAN BOG‘LANING</a></div>
 </section>
 <section class="section location-section" id="location">
  <div class="section-head"><div><div class="eyebrow">Bizni toping</div><h2>Oshxonamiz manzili</h2></div><p class="section-sub">Do‘stlik Oshxonasiga kelishingiz uchun xaritadagi joylashuvimizni oching va yo‘nalishni belgilang.</p></div>
  <div class="location-wrap">
   <div class="location-card"><div class="location-pin">📍</div><div class="eyebrow">Do‘stlik Oshxonasi</div><h2 style="font:700 30px 'Playfair Display',serif;margin:12px 0 0">Biz sizni kutamiz!</h2><p>Manzilimizni Google Maps orqali ko‘ring. “Yo‘nalish” tugmasini bosib, oshxonamizga qanday borishni bilib oling.</p><a class="button" href="https://maps.app.goo.gl/DW32YBZ5DwyJsxN69" target="_blank" rel="noopener">📍 XARITADA OCHISH ↗</a></div>
-  <div class="location-map"><img src="{% static 'menu/images/dostlik-location.png' %}" onerror="this.onerror=null;this.src='../../static/menu/images/dostlik-location.png'" alt="Oshxonamiz joylashgan manzil xaritasi"></div>
+  <div class="location-map"><img src="{% static 'menu/images/dostlik-location.png' %}" alt="Oshxonamiz joylashgan manzil xaritasi" loading="lazy" decoding="async"></div>
  </div>
 </section>
 <section class="callout" id="contact"><div><div class="eyebrow">Sizni kutamiz</div><h2>Bugun mazali taom tanlang!</h2><p>Buyurtma va ma’lumot uchun qo‘ng‘iroq qiling: +998 91 757 05 77.</p></div><a class="button" href="tel:+998917570577">☎ +998 91 757 05 77</a></section>
 </main>
 <footer class="footer"><div><strong>DO‘STLIK OSHXONASI</strong><br>Milliy ta’m va samimiy xizmat.</div><div>Namangan, O‘zbekiston<br>© 2027 Do‘stlik Oshxonasi</div></footer>
 <script src="{% static 'menu/js/menu-gallery.js' %}" defer></script>
+<script src="{% static 'menu/js/mobile-menu.js' %}" defer></script>
 </body>
 </html>

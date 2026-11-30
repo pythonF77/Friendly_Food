@@ -3,12 +3,12 @@
 <html lang="uz">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e8f6ff">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102b20">
   <title>{{ taom.name }} | Do‘stlik oshxonasi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{% static 'menu/css/site.css' %}">
 </head>
 <body class="detail-page">
@@ -27,11 +27,11 @@
       <div class="detail-photo" data-carousel>
         {% if taom.gallery_images %}
           {% for photo in taom.gallery_images %}
-          <img{% if forloop.first %} class="active"{% endif %} src="{{ photo.url }}" data-fallback-src="{{ taom.fallback_image_url }}" alt="{{ photo.alt }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}">
+          <img{% if forloop.first %} class="active"{% endif %} src="{{ photo.url }}" data-fallback-src="{{ taom.fallback_image_url }}" alt="{{ photo.alt }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
           {% endfor %}
           {% if taom.gallery_images|length > 1 %}<span class="gallery-count">1 / {{ taom.gallery_images|length }}</span>{% endif %}
         {% elif taom.fallback_image_url %}
-          <img class="active" src="{{ taom.fallback_image_url }}" alt="{{ taom.name }}">
+          <img class="active" src="{{ taom.fallback_image_url }}" alt="{{ taom.name }}" decoding="async">
         {% endif %}
         <span class="gallery-placeholder photo-fallback" aria-hidden="true" hidden>D</span>
       </div>
@@ -87,9 +87,9 @@
         <a class="dish" href="{% url 'menu_detail' menyu.id %}">
           <span class="dish-photo">
             {% if menyu.gallery_images %}
-              <img src="{{ menyu.gallery_images.0.url }}" data-fallback-src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy" onerror="if(this.dataset.fallbackSrc&&!this.dataset.fallbackTried){this.dataset.fallbackTried='1';this.src=this.dataset.fallbackSrc;}else{this.closest('.dish-photo').classList.add('photo-missing');this.remove();}">
+              <img src="{{ menyu.gallery_images.0.url }}" data-fallback-src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy" decoding="async" onerror="if(this.dataset.fallbackSrc&&!this.dataset.fallbackTried){this.dataset.fallbackTried='1';this.src=this.dataset.fallbackSrc;}else{this.closest('.dish-photo').classList.add('photo-missing');this.remove();}">
             {% elif menyu.fallback_image_url %}
-              <img src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy">
+              <img src="{{ menyu.fallback_image_url }}" alt="{{ menyu.name }}" loading="lazy" decoding="async">
             {% else %}
               <span class="photo-fallback" aria-hidden="true">D</span>
             {% endif %}

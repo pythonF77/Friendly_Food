@@ -1,10 +1,10 @@
 :root {
-  --admin-ink: #202a29;
-  --admin-muted: #687370;
-  --admin-tile: #17556a;
-  --admin-tile-deep: #103e50;
-  --admin-red: #a94335;
-  --admin-gold: #d4a33c;
+  --admin-ink: #17231c;
+  --admin-muted: #68736b;
+  --admin-tile: #173d2b;
+  --admin-tile-deep: #102b20;
+  --admin-red: #a97820;
+  --admin-gold: #d7a94b;
 }
 
 body { color: var(--admin-ink); }
@@ -17,16 +17,16 @@ body { color: var(--admin-ink); }
 div.breadcrumbs { padding: 12px 30px; background: var(--admin-tile); }
 #content { padding: 28px 30px; }
 #content h1 { color: var(--admin-ink); font-size: 25px; font-weight: 600; }
-.module, .inline-group { overflow: hidden; border: 1px solid #d9e0dc; border-radius: 5px; box-shadow: none; }
-.module h2, .module caption, .inline-group h2 { background: #e3ebe7; color: var(--admin-ink); }
+.module, .inline-group { overflow: hidden; border: 1px solid #e4e0d6; border-radius: 5px; box-shadow: none; }
+.module h2, .module caption, .inline-group h2 { background: #f0ede4; color: var(--admin-ink); }
 div .submit-row input.default, input[type=submit].default, .submit-row input { background: var(--admin-tile); border-radius: 3px; }
 div .submit-row input.default:hover, input[type=submit].default:hover, .submit-row input:hover { background: var(--admin-tile-deep); }
 .object-tools a:link, .object-tools a:visited { background: var(--admin-tile); border-radius: 3px; }
 .object-tools a:hover { background: var(--admin-tile-deep); }
-#changelist-filter { border: 1px solid #d9e0dc; border-radius: 4px; }
+#changelist-filter { border: 1px solid #e4e0d6; border-radius: 4px; }
 #changelist-filter h2 { background: var(--admin-tile-deep); }
-#changelist table thead th { background: #e3ebe7; }
-#changelist table tbody tr:hover { background: #f2f6f3; }
+#changelist table thead th { background: #f0ede4; }
+#changelist table tbody tr:hover { background: #f6f3eb; }
 a:link, a:visited { color: var(--admin-tile); }
 a:hover { color: var(--admin-red); }
 input:focus, select:focus, textarea:focus, .vTextField:focus { outline: 2px solid var(--admin-gold); outline-offset: 1px; }
